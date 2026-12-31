@@ -567,8 +567,8 @@ fn show_cell(world: &mut World, args: &Value) -> Result<String, String> {
     let stains = names("stains");
     if !stains.is_empty() {
         let picked: Vec<Option<usize>> = stains.iter().map(|s| dish.index(s)).collect();
-        for k in 0..3 {
-            view.stains[k] = picked.get(k).copied().flatten();
+        for (k, stain) in view.stains.iter_mut().enumerate() {
+            *stain = picked.get(k).copied().flatten();
         }
     }
     let dish = &mut view.dish;
