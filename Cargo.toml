@@ -2,7 +2,7 @@
 name         = "cellstage"
 version      = "0.1.0"
 edition      = "2024"
-rust-version = "1.97"
+rust-version = "1.97.1"
 authors      = ["Nicolas Godzik"]
 license      = "MIT"
 description  = "A stage an agent draws biology on: proteins, cells, tissues, and cellweave's simulations, driven over MCP."
